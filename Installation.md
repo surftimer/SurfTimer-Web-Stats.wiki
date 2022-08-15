@@ -2,6 +2,9 @@
 
 Surftimer-Web-Stats works on latest Release of [Surftimer-Official](https://github.com/surftimer/Surftimer-Official). (May be problems on Pre-Release versions).
 
+#### General Requirements
+* Maps must have selected tier and be added to server with sm_addnewmap(!addnewmap) command on server
+
 ### Standalone
 
 #### Requirements
@@ -9,7 +12,6 @@ Surftimer-Web-Stats works on latest Release of [Surftimer-Official](https://gith
 * Web Server
 * PHP7+
 * A MySQL Database with [Surftimer-Official](https://github.com/surftimer/Surftimer-Official) data (MySQL 5.7, MySQL 8+, MariaDB supported)
-* Maps must have selected tier and be added to server with sm_addnewmap(!addnewmap) command on server
 
 #### Installation
 
