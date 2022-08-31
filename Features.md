@@ -1,6 +1,6 @@
 # All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web-Stats)
 
-### General Features
+## General Features
 * Dashboard with TOP players and recent Records
 * Top Players, Recent Records & Most Active Section
 * Maps Section (Complete Statistics)
@@ -9,8 +9,8 @@
 * Languages (Czech, Danish, English, French, German, Korean, Portuguese, Slovak, Spanish, Turkish)
 * Player Flags (Requires surftimer version: 1.1.2 or above)
 
-### Features per page
-- #### Dashboard
+## Features per page
+- ### Dashboard
   - General Statistics
     - Total Players
     - Total Maps
@@ -24,10 +24,10 @@
   - Top 10 stage WR holders
   - Recently added maps
 
-- #### Top Players
+- ### Top Players
   - List of TOP 1,000 players with general statistics
 
-- #### Map Collection
+- ### Map Collection
   - List of all available maps with general statistics
   - Single map page
     - General map informations
@@ -37,13 +37,13 @@
       - Total Stage Completions
     - All Bonuses Completions
 
-- #### Most Active
+- ### Most Active
   - List of all players that have exactly or more than 60 minutes of playtime with thematic statistics
 
-- #### Recent Records
+- ### Recent Records
   - List of last 100 map records with thematic statistics
 
-- #### Player Profile
+- ### Player Profile
   - General player informations
   - Player completions by map tier
   - All Player finished Maps
