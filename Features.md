@@ -1,4 +1,4 @@
-## All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web-Stats)
+# All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web-Stats)
 
 ### General Features
 * Dashboard with TOP players and recent Records
