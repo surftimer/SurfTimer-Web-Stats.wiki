@@ -11,25 +11,25 @@
 
 ## Features per page
 - ### Dashboard
-  - #### General Statistics
+  - General Statistics
     - Total Players
     - Total Maps
     - Total Bonuses
     - Total Completions
     - Hours Played
-  - #### Recent 10 Map records
-  - #### Top 10 Players
-  - #### Top 10 WR holders
-  - #### Top 10 bonus WR Holders
-  - #### Top 10 stage WR holders
-  - #### Recently added maps
+  - Recent 10 Map records
+  - Top 10 Players
+  - Top 10 WR holders
+  - Top 10 bonus WR Holders
+  - Top 10 stage WR holders
+  - Recently added maps
 
 - ### Top Players
-  - #### List of TOP 1,000 players with general statistics
+  - List of TOP 1,000 players with general statistics
 
 - ### Map Collection
-  - #### List of all available maps with general statistics
-  - #### Single map page
+  - List of all available maps with general statistics
+  - Single map page
     - General map informations
     - All Map Completions
     - Top Stages Completions
@@ -38,14 +38,14 @@
     - All Bonuses Completions
 
 - ### Most Active
-  - #### List of all players that have exactly or more than 60 minutes of playtime with thematic statistics
+  - List of all players that have exactly or more than 60 minutes of playtime with thematic statistics
 
 - ### Recent Records
-  - #### List of last 100 map records with thematic statistics
+  - List of last 100 map records with thematic statistics
 
 - ### Player Profile
-  - #### General player informations
-  - #### Player completions by map tier
-  - #### All Player finished Maps
-  - #### All Player finished Bonuses
-  - #### All Player finished Stages
+  - General player informations
+  - Player completions by map tier
+  - All Player finished Maps
+  - All Player finished Bonuses
+  - All Player finished Stages
