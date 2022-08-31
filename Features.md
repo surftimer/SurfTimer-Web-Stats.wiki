@@ -1,6 +1,6 @@
-All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web-Stats)
+## All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web-Stats)
 
-**General Features:**
+### General Features:
 * Dashboard with TOP players and recent Records
 * Top Players, Recent Records & Most Active Section
 * Maps Section (Complete Statistics)
@@ -9,7 +9,7 @@ All Features of [SurfTimer-Web-Stats](https://github.com/surftimer/SurfTimer-Web
 * Languages (Czech, Danish, English, French, German, Korean, Portuguese, Slovak, Spanish, Turkish)
 * Player Flags (Requires surftimer version: 1.1.2 or above)
 
-**Features per page:**
+#### Features per page:
 - **Dashboard**
   - General Statistics
     - Total Players
