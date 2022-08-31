@@ -10,7 +10,7 @@
 * Player Flags (Requires surftimer version: 1.1.2 or above)
 
 #### Features per page
-- **Dashboard**
+- ##### Dashboard
   - General Statistics
     - Total Players
     - Total Maps
