@@ -10,14 +10,15 @@ Surftimer-Web-Stats works on latest Release of [Surftimer-Official](https://gith
 #### Requirements
 
 * Web Server
-* PHP7+
+* PHP7+ (PHP extensions: mysqli, bcmath)
 * A MySQL Database with [Surftimer-Official](https://github.com/surftimer/Surftimer-Official) data (MySQL 5.7, MySQL 8+, MariaDB supported)
+* DB user with permissions to SELECT, ALTER TABLE, UPDATE AND INSERT.
 
 #### Installation
 
 * Download the latest version from the release page [here](https://github.com/KristianP26/Surftimer-Web-Stats/releases)
-* Copy unziped files into your web site directory
-* Edit `config.php`
+* Copy unziped files into your website directory
+* Edit `/inc/config.php`
 
 ### Docker
 
