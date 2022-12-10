@@ -10,7 +10,7 @@ Surftimer-Web-Stats works on latest Release of [Surftimer-Official](https://gith
 #### Requirements
 
 * Web Server
-* PHP7+ (PHP extensions: mysqli, bcmath)
+* PHP-8.0+ (PHP extensions: mysqli, bcmath)
 * A MySQL Database with [Surftimer-Official](https://github.com/surftimer/Surftimer-Official) data (MySQL 5.7, MySQL 8+, MariaDB supported)
 * DB user with permissions to SELECT, ALTER TABLE, UPDATE AND INSERT.
 
